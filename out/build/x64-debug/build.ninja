@@ -107,7 +107,7 @@ build cmake_object_order_depends_target_ChatServer: phony || .
 
 build src\server\CMakeFiles\ChatServer.dir\chatserver.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\chatserver.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
@@ -115,7 +115,7 @@ build src\server\CMakeFiles\ChatServer.dir\chatserver.cpp.obj: CXX_COMPILER__Cha
 
 build src\server\CMakeFiles\ChatServer.dir\chatservice.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\chatservice.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
@@ -123,7 +123,7 @@ build src\server\CMakeFiles\ChatServer.dir\chatservice.cpp.obj: CXX_COMPILER__Ch
 
 build src\server\CMakeFiles\ChatServer.dir\main.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\main.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
@@ -131,7 +131,7 @@ build src\server\CMakeFiles\ChatServer.dir\main.cpp.obj: CXX_COMPILER__ChatServe
 
 build src\server\CMakeFiles\ChatServer.dir\db\db.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\db\db.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir\db
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
@@ -139,7 +139,7 @@ build src\server\CMakeFiles\ChatServer.dir\db\db.cpp.obj: CXX_COMPILER__ChatServ
 
 build src\server\CMakeFiles\ChatServer.dir\model\friendmodel.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\model\friendmodel.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir\model
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
@@ -147,7 +147,7 @@ build src\server\CMakeFiles\ChatServer.dir\model\friendmodel.cpp.obj: CXX_COMPIL
 
 build src\server\CMakeFiles\ChatServer.dir\model\groupmodel.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\model\groupmodel.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir\model
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
@@ -155,7 +155,7 @@ build src\server\CMakeFiles\ChatServer.dir\model\groupmodel.cpp.obj: CXX_COMPILE
 
 build src\server\CMakeFiles\ChatServer.dir\model\offlinemsgmodel.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\model\offlinemsgmodel.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir\model
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
@@ -163,9 +163,17 @@ build src\server\CMakeFiles\ChatServer.dir\model\offlinemsgmodel.cpp.obj: CXX_CO
 
 build src\server\CMakeFiles\ChatServer.dir\model\usermodel.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\model\usermodel.cpp || cmake_object_order_depends_target_ChatServer
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir\model
+  TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
+  TARGET_PDB = D:\CppProject\routine\CHAT\bin\ChatServer.pdb
+
+build src\server\CMakeFiles\ChatServer.dir\redis\redis.cpp.obj: CXX_COMPILER__ChatServer_unscanned_Debug D$:\CppProject\routine\CHAT\src\server\redis\redis.cpp || cmake_object_order_depends_target_ChatServer
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
+  OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
+  OBJECT_FILE_DIR = src\server\CMakeFiles\ChatServer.dir\redis
   TARGET_COMPILE_PDB = src\server\CMakeFiles\ChatServer.dir\
   TARGET_PDB = D:\CppProject\routine\CHAT\bin\ChatServer.pdb
 
@@ -177,10 +185,10 @@ build src\server\CMakeFiles\ChatServer.dir\model\usermodel.cpp.obj: CXX_COMPILER
 #############################################
 # Link the executable D:\CppProject\routine\CHAT\bin\ChatServer.exe
 
-build D$:\CppProject\routine\CHAT\bin\ChatServer.exe: CXX_EXECUTABLE_LINKER__ChatServer_Debug src\server\CMakeFiles\ChatServer.dir\chatserver.cpp.obj src\server\CMakeFiles\ChatServer.dir\chatservice.cpp.obj src\server\CMakeFiles\ChatServer.dir\main.cpp.obj src\server\CMakeFiles\ChatServer.dir\db\db.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\friendmodel.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\groupmodel.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\offlinemsgmodel.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\usermodel.cpp.obj
+build D$:\CppProject\routine\CHAT\bin\ChatServer.exe: CXX_EXECUTABLE_LINKER__ChatServer_Debug src\server\CMakeFiles\ChatServer.dir\chatserver.cpp.obj src\server\CMakeFiles\ChatServer.dir\chatservice.cpp.obj src\server\CMakeFiles\ChatServer.dir\main.cpp.obj src\server\CMakeFiles\ChatServer.dir\db\db.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\friendmodel.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\groupmodel.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\offlinemsgmodel.cpp.obj src\server\CMakeFiles\ChatServer.dir\model\usermodel.cpp.obj src\server\CMakeFiles\ChatServer.dir\redis\redis.cpp.obj
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
-  LINK_LIBRARIES = muduo_net.lib  muduo_base.lib  mysqlclient.lib  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
+  LINK_LIBRARIES = muduo_net.lib  muduo_base.lib  mysqlclient.lib  hiredis.lib  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
   OBJECT_DIR = src\server\CMakeFiles\ChatServer.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
@@ -228,7 +236,7 @@ build cmake_object_order_depends_target_ChatClient: phony || .
 
 build src\client\CMakeFiles\ChatClient.dir\main.cpp.obj: CXX_COMPILER__ChatClient_unscanned_Debug D$:\CppProject\routine\CHAT\src\client\main.cpp || cmake_object_order_depends_target_ChatClient
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI /utf-8
-  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model
+  INCLUDES = -ID:\CppProject\routine\CHAT\include -ID:\CppProject\routine\CHAT\include\server -ID:\CppProject\routine\CHAT\include\server\db -ID:\CppProject\routine\CHAT\include\server\model -ID:\CppProject\routine\CHAT\include\server\redis
   OBJECT_DIR = src\client\CMakeFiles\ChatClient.dir
   OBJECT_FILE_DIR = src\client\CMakeFiles\ChatClient.dir
   TARGET_COMPILE_PDB = src\client\CMakeFiles\ChatClient.dir\

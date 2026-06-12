@@ -99,7 +99,7 @@ CMAKE_INSTALL_PREFIX:PATH=D:/CppProject/routine/CHAT/out/install/x64-debug
 CMAKE_LINKER:FILEPATH=D:/ccc/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/link.exe
 
 //No help, variable specified on the command line.
-CMAKE_MAKE_PROGRAM:UNINITIALIZED=d:\ccc\common7\ide\commonextensions\microsoft\cmake\Ninja\ninja.exe
+CMAKE_MAKE_PROGRAM:UNINITIALIZED=D:\CCC\COMMON7\IDE\COMMONEXTENSIONS\MICROSOFT\CMAKE\Ninja\ninja.exe
 
 //Flags used by the linker during the creation of modules during
 // all build types.

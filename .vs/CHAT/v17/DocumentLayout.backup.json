@@ -1,0 +1,467 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CppProject\\routine\\CHAT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\chatservice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\chatservice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\chatservice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\chatservice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\chatserver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\chatserver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\redis\\redis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\redis\\redis.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\chatserver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\chatserver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\user.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\user.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\client\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\client\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\db\\db.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\db\\db.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\public.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\public.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\db\\db.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\db\\db.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\model\\offlinemsgmodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\model\\offlinemsgmodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\model\\friendmodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\model\\friendmodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\model\\groupmodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\model\\groupmodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\group.h||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\group.h||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\model\\offlinemsgmodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\model\\offlinemsgmodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\client\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\client\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\groupuser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\groupuser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\model\\groupmodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\model\\groupmodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\model\\usermodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\model\\usermodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\model\\friendmodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\model\\friendmodel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\src\\server\\model\\usermodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\server\\model\\usermodel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\include\\server\\friend.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\server\\friend.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CppProject\\routine\\CHAT\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 22,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "redis.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\redis\\redis.h",
+              "RelativeDocumentMoniker": "include\\server\\redis\\redis.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\redis\\redis.h",
+              "RelativeToolTip": "include\\server\\redis\\redis.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-12T10:41:48.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "groupmodel.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\groupmodel.cpp",
+              "RelativeDocumentMoniker": "src\\server\\model\\groupmodel.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\groupmodel.cpp",
+              "RelativeToolTip": "src\\server\\model\\groupmodel.cpp",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T13:32:00.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "chatservice.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\chatservice.cpp",
+              "RelativeDocumentMoniker": "src\\server\\chatservice.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\chatservice.cpp",
+              "RelativeToolTip": "src\\server\\chatservice.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-07T02:20:43.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "group.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\group.h",
+              "RelativeDocumentMoniker": "include\\server\\group.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\group.h",
+              "RelativeToolTip": "include\\server\\group.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-02T13:34:19.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\client\\main.cpp",
+              "RelativeDocumentMoniker": "src\\client\\main.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\client\\main.cpp",
+              "RelativeToolTip": "src\\client\\main.cpp",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwDgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-23T13:32:48.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\main.cpp",
+              "RelativeDocumentMoniker": "src\\server\\main.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\main.cpp",
+              "RelativeToolTip": "src\\server\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-02T13:24:53.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "offlinemsgmodel.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\offlinemsgmodel.cpp",
+              "RelativeDocumentMoniker": "src\\server\\model\\offlinemsgmodel.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\offlinemsgmodel.cpp",
+              "RelativeToolTip": "src\\server\\model\\offlinemsgmodel.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T14:07:45.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "chatserver.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\chatserver.cpp",
+              "RelativeDocumentMoniker": "src\\server\\chatserver.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\chatserver.cpp",
+              "RelativeToolTip": "src\\server\\chatserver.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T12:17:27.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "CMakeLists.txt",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\CMakeLists.txt",
+              "RelativeToolTip": "CMakeLists.txt",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-28T13:27:49.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "user.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\user.h",
+              "RelativeDocumentMoniker": "include\\server\\user.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\user.h",
+              "RelativeToolTip": "include\\server\\user.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-02T13:33:26.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "src\\CMakeLists.txt",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\CMakeLists.txt",
+              "RelativeToolTip": "src\\CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-23T13:38:00.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\client\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "src\\client\\CMakeLists.txt",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\client\\CMakeLists.txt",
+              "RelativeToolTip": "src\\client\\CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-23T13:33:01.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "groupuser.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\groupuser.h",
+              "RelativeDocumentMoniker": "include\\server\\groupuser.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\groupuser.h",
+              "RelativeToolTip": "include\\server\\groupuser.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T07:47:28.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "groupmodel.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\groupmodel.h",
+              "RelativeDocumentMoniker": "include\\server\\model\\groupmodel.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\groupmodel.h",
+              "RelativeToolTip": "include\\server\\model\\groupmodel.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T07:47:08.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "friendmodel.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\friendmodel.cpp",
+              "RelativeDocumentMoniker": "src\\server\\model\\friendmodel.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\friendmodel.cpp",
+              "RelativeToolTip": "src\\server\\model\\friendmodel.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-16T11:08:35.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "src\\server\\CMakeLists.txt",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\CMakeLists.txt",
+              "RelativeToolTip": "src\\server\\CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-23T12:55:05.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "friendmodel.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\friendmodel.h",
+              "RelativeDocumentMoniker": "include\\server\\model\\friendmodel.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\friendmodel.h",
+              "RelativeToolTip": "include\\server\\model\\friendmodel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAABIwA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-16T11:06:37.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "offlinemsgmodel.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\offlinemsgmodel.h",
+              "RelativeDocumentMoniker": "include\\server\\model\\offlinemsgmodel.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\offlinemsgmodel.h",
+              "RelativeToolTip": "include\\server\\model\\offlinemsgmodel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T14:03:40.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "chatserver.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\chatserver.h",
+              "RelativeDocumentMoniker": "include\\server\\chatserver.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\chatserver.h",
+              "RelativeToolTip": "include\\server\\chatserver.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-10T13:46:10.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "public.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\public.h",
+              "RelativeDocumentMoniker": "include\\public.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\public.h",
+              "RelativeToolTip": "include\\public.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-07T02:46:32.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "chatservice.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\chatservice.h",
+              "RelativeDocumentMoniker": "include\\server\\chatservice.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\chatservice.h",
+              "RelativeToolTip": "include\\server\\chatservice.h",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-07T02:18:53.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "usermodel.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\usermodel.cpp",
+              "RelativeDocumentMoniker": "src\\server\\model\\usermodel.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\model\\usermodel.cpp",
+              "RelativeToolTip": "src\\server\\model\\usermodel.cpp",
+              "ViewState": "AgIAAB8AAAAAAAAAAAASwCUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-02T14:00:54.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "usermodel.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\usermodel.h",
+              "RelativeDocumentMoniker": "include\\server\\model\\usermodel.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\model\\usermodel.h",
+              "RelativeToolTip": "include\\server\\model\\usermodel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-02T13:58:19.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "friend.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\friend.h",
+              "RelativeDocumentMoniker": "include\\server\\friend.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\friend.h",
+              "RelativeToolTip": "include\\server\\friend.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-02T13:34:01.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "db.h",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\include\\server\\db\\db.h",
+              "RelativeDocumentMoniker": "include\\server\\db\\db.h",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\include\\server\\db\\db.h",
+              "RelativeToolTip": "include\\server\\db\\db.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-02T12:59:54.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "db.cpp",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\src\\server\\db\\db.cpp",
+              "RelativeDocumentMoniker": "src\\server\\db\\db.cpp",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\src\\server\\db\\db.cpp",
+              "RelativeToolTip": "src\\server\\db\\db.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-02T12:04:41.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\CppProject\\routine\\CHAT\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "CMakeLists.txt",
+              "ToolTip": "D:\\CppProject\\routine\\CHAT\\CMakeLists.txt",
+              "RelativeToolTip": "CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-02T12:22:30.194Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

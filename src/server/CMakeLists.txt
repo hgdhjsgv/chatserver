@@ -1,8 +1,10 @@
-#¶¨ÒåÁËÒ»¸öSRC_LIST±äÁ¿£¬°üº¬Ä¿Â¼ÏÂµÄËùÓĞÔ´ÎÄ¼ş
+# å®šä¹‰äº†ä¸€ä¸ªSRC_LISTå˜é‡ï¼ŒåŒ…å«äº†è¯¥ç›®å½•ä¸‹æ‰€æœ‰çš„æºæ–‡ä»¶
 aux_source_directory(. SRC_LIST)
 aux_source_directory(./db DB_LIST)
 aux_source_directory(./model MODEL_LIST)
-#Ö¸¶¨Éú³É¿ÉÖ´ĞĞÎÄ¼ş
-add_executable(ChatServer ${SRC_LIST} ${DB_LIST} ${MODEL_LIST})
-#Ö¸¶¨¿ÉÖ´ĞĞÎÄ¼şÁ´½ÓÊ±ĞèÒªµÄ¿âÎÄ¼ş
-target_link_libraries(ChatServer muduo_net muduo_base mysqlclient pthread)
+aux_source_directory(./redis REDIS_LIST)
+
+# æŒ‡å®šç”Ÿæˆå¯æ‰§è¡Œæ–‡ä»¶
+add_executable(ChatServer ${SRC_LIST} ${DB_LIST} ${MODEL_LIST} ${REDIS_LIST})
+# æŒ‡å®šå¯æ‰§è¡Œæ–‡ä»¶é“¾æ¥æ—¶éœ€è¦ä¾èµ–çš„åº“æ–‡ä»¶
+target_link_libraries(ChatServer muduo_net muduo_base mysqlclient hiredis pthread)

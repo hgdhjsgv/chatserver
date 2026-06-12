@@ -1,87 +1,74 @@
 #ifndef CHATSERVICE_H
 #define CHATSERVICE_H
 
-#include<muduo/net/TcpConnection.h>
-#include<unordered_map>
-#include<functional>
-#include <muduo/base/Timestamp.h>
-#include<nlohmann/json.hpp>
-#include"usermodel.h"
-#include<mutex>
-#include"offlinemsgmodel.h"
-#include"friendmodel.h"
-#include"groupmodel.h"
-
+#include <muduo/net/TcpConnection.h>
+#include <unordered_map>
+#include <functional>
+#include <mutex>
 using namespace std;
 using namespace muduo;
 using namespace muduo::net;
+
+#include "redis.h"
+#include "groupmodel.h"
+#include "friendmodel.h"
+#include "usermodel.h"
+#include "offlinemsgmodel.h"
+#include<jsoncpp/json/json.h>
 using json = nlohmann::json;
 
-using MsgHandler = std::function<void(const TcpConnectionPtr& conn
-	, json& js, Timestamp time)>;
+// è¡¨ç¤ºå¤„ç†æ¶ˆæ¯çš„äº‹ä»¶å›è°ƒæ–¹æ³•ç±»å‹
+using MsgHandler = std::function<void(const TcpConnectionPtr& conn, json& js, Timestamp)>;
 
-//ÁÄÌì·şÎñÆ÷ÒµÎñÀà
+// èŠå¤©æœåŠ¡å™¨ä¸šåŠ¡ç±»
 class ChatService
 {
 public:
-	//»ñÈ¡µ¥Àı¶ÔÏóµÄ½Ó¿Úº¯Êı
-	static ChatService* instance();
+    // è·å–å•ä¾‹å¯¹è±¡çš„æ¥å£å‡½æ•°
+    static ChatService* instance();
+    // å¤„ç†ç™»å½•ä¸šåŠ¡
+    void login(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // å¤„ç†æ³¨å†Œä¸šåŠ¡
+    void reg(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // ä¸€å¯¹ä¸€èŠå¤©ä¸šåŠ¡
+    void oneChat(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // æ·»åŠ å¥½å‹ä¸šåŠ¡
+    void addFriend(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // åˆ›å»ºç¾¤ç»„ä¸šåŠ¡
+    void createGroup(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // åŠ å…¥ç¾¤ç»„ä¸šåŠ¡
+    void addGroup(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // ç¾¤ç»„èŠå¤©ä¸šåŠ¡
+    void groupChat(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // å¤„ç†æ³¨é”€ä¸šåŠ¡
+    void loginout(const TcpConnectionPtr& conn, json& js, Timestamp time);
+    // å¤„ç†å®¢æˆ·ç«¯å¼‚å¸¸é€€å‡º
+    void clientCloseException(const TcpConnectionPtr& conn);
+    // æœåŠ¡å™¨å¼‚å¸¸ï¼Œä¸šåŠ¡é‡ç½®æ–¹æ³•
+    void reset();
+    // è·å–æ¶ˆæ¯å¯¹åº”çš„å¤„ç†å™¨
+    MsgHandler getHandler(int msgid);
+    // ä»redisæ¶ˆæ¯é˜Ÿåˆ—ä¸­è·å–è®¢é˜…çš„æ¶ˆæ¯
+    void handleRedisSubscribeMessage(int, string);
 
-	//´¦ÀíµÇÂ¼ÒµÎñ
-	void login(const TcpConnectionPtr& conn, json& js, Timestamp time);
-
-	//´¦Àí×¢²áÒµÎñ
-	void reg(const TcpConnectionPtr& conn, json& js, Timestamp time);
-
-	//»ñÈ¡ÏûÏ¢¶ÔÓ¦µÄ´¦ÀíÆ÷
-	MsgHandler getHandler(int msgid);
-
-	//´¦Àí¿Í»§¶ËÒì³£ÍË³ö
-	void clientCloseException(const TcpConnectionPtr& conn);
-
-	//·şÎñÆ÷Òì³££¬ÖØÖÃµÇÂ¼ĞÅÏ¢
-	void reset();
-
-	//Ò»¶ÔÒ»ÁÄÌìÏûÏ¢
-	void oneChat(const TcpConnectionPtr& conn, json& js, Timestamp time);
-
-	//Ìí¼ÓºÃÓÑ
-	void addFriend(const TcpConnectionPtr& conn, json& js, Timestamp time);
-
-	//´´½¨Èº×é
-	void createGroup(const TcpConnectionPtr& conn, json& js, Timestamp time);
-
-	//¼ÓÈëÈº×é
-	void addGroup(const TcpConnectionPtr& conn, json& js, Timestamp time);
-
-	//Èº×éÁÄÌì
-	void groupChat(const TcpConnectionPtr& conn, json& js, Timestamp time);
-
-	//´¦Àí×¢ÏúÒµÎñ
-	void loginout(const TcpConnectionPtr& conn, json& js, Timestamp time);
 private:
+    ChatService();
 
-	ChatService();
+    // å­˜å‚¨æ¶ˆæ¯idå’Œå…¶å¯¹åº”çš„ä¸šåŠ¡å¤„ç†æ–¹æ³•
+    unordered_map<int, MsgHandler> _msgHandlerMap;
+    // å­˜å‚¨åœ¨çº¿ç”¨æˆ·çš„é€šä¿¡è¿æ¥
+    unordered_map<int, TcpConnectionPtr> _userConnMap;
+    // å®šä¹‰äº’æ–¥é”ï¼Œä¿è¯_userConnMapçš„çº¿ç¨‹å®‰å…¨
+    mutex _connMutex;
 
+    // æ•°æ®æ“ä½œç±»å¯¹è±¡
+    UserModel _userModel;
+    OfflineMsgModel _offlineMsgModel;
+    FriendModel _friendModel;
+    GroupModel _groupModel;
 
-	//´æ´¢ÏûÏ¢idºÍÆäËû¶ÔÓ¦µÄÒµÎñ´¦Àí·½·¨
-	std::unordered_map<int, MsgHandler>_msgHandlerMap;
-
-	// ´æ´¢ÏàÓ¦µÄÍ¨ĞÅÁ¬½Ó
-	unordered_map<int, TcpConnectionPtr> _userConnMap;
-
-	// ¶¨Òå»¥³âËø£¬±£Ö¤_connMutexµÄÏß³Ì°²È«
-	mutex _connMutex;
-
-	//Êı¾İ²Ù×÷Àà¶ÔÏó
-	UserModel _userModel;
-	OfflineMsgModel _offlineMsgModel;
-	FriendModel _friendModel;
-	GroupModel _groupModel;
+    // redisæ“ä½œå¯¹è±¡
+    Redis _redis;
 };
 
-
-
-
-
-#endif // !CHATSERVICE_H
+#endif

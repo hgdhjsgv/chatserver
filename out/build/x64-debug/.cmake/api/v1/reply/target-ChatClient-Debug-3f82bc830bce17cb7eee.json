@@ -2,7 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "/home/test/.vs/CHAT/bin/ChatClient"
+			"path" : "D:/CppProject/routine/CHAT/bin/ChatClient.exe"
+		},
+		{
+			"path" : "D:/CppProject/routine/CHAT/bin/ChatClient.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -11,6 +14,7 @@
 		"commands" : 
 		[
 			"add_executable",
+			"target_link_libraries",
 			"add_compile_options",
 			"include_directories"
 		],
@@ -31,43 +35,49 @@
 				"parent" : 0
 			},
 			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 8,
+				"parent" : 0
+			},
+			{
 				"file" : 1
 			},
 			{
-				"command" : 1,
-				"file" : 1,
-				"line" : 20,
-				"parent" : 2
-			},
-			{
-				"command" : 1,
-				"file" : 1,
-				"line" : 21,
-				"parent" : 2
-			},
-			{
 				"command" : 2,
+				"file" : 1,
+				"line" : 17,
+				"parent" : 3
+			},
+			{
+				"command" : 3,
 				"file" : 1,
 				"line" : 33,
-				"parent" : 2
+				"parent" : 3
 			},
 			{
-				"command" : 2,
+				"command" : 3,
 				"file" : 1,
 				"line" : 34,
-				"parent" : 2
+				"parent" : 3
 			},
 			{
-				"command" : 2,
+				"command" : 3,
 				"file" : 1,
 				"line" : 35,
-				"parent" : 2
+				"parent" : 3
 			},
 			{
-				"command" : 2,
+				"command" : 3,
 				"file" : 1,
 				"line" : 36,
-				"parent" : 2
+				"parent" : 3
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 37,
+				"parent" : 3
 			}
 		]
 	},
@@ -77,37 +87,34 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-g -g  "
-				},
-				{
-					"backtrace" : 3,
-					"fragment" : "-finput-charset=UTF-8"
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI"
 				},
 				{
 					"backtrace" : 4,
-					"fragment" : "-fexec-charset=UTF-8"
-				},
-				{
-					"fragment" : "-std=gnu++11"
+					"fragment" : "/utf-8"
 				}
 			],
 			"includes" : 
 			[
 				{
 					"backtrace" : 5,
-					"path" : "/home/test/.vs/CHAT/include"
+					"path" : "D:/CppProject/routine/CHAT/include"
 				},
 				{
 					"backtrace" : 6,
-					"path" : "/home/test/.vs/CHAT/include/server"
+					"path" : "D:/CppProject/routine/CHAT/include/server"
 				},
 				{
 					"backtrace" : 7,
-					"path" : "/home/test/.vs/CHAT/include/server/db"
+					"path" : "D:/CppProject/routine/CHAT/include/server/db"
 				},
 				{
 					"backtrace" : 8,
-					"path" : "/home/test/.vs/CHAT/include/server/model"
+					"path" : "D:/CppProject/routine/CHAT/include/server/model"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "D:/CppProject/routine/CHAT/include/server/redis"
 				}
 			],
 			"language" : "CXX",
@@ -123,22 +130,27 @@
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "-g -g",
+				"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc;-g /MDd /Ob0 /Od /RTC1 -ZI",
 				"role" : "flags"
 			},
 			{
-				"fragment" : "",
+				"fragment" : "/machine:x64 /debug /INCREMENTAL /subsystem:console",
 				"role" : "flags"
 			},
 			{
-				"fragment" : "-lpthread",
+				"backtrace" : 2,
+				"fragment" : "pthread.lib",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib",
 				"role" : "libraries"
 			}
 		],
 		"language" : "CXX"
 	},
 	"name" : "ChatClient",
-	"nameOnDisk" : "ChatClient",
+	"nameOnDisk" : "ChatClient.exe",
 	"paths" : 
 	{
 		"build" : "src/client",

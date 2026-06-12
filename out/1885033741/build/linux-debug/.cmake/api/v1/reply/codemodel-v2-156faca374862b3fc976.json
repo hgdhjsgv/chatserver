@@ -85,14 +85,14 @@
 				{
 					"directoryIndex" : 3,
 					"id" : "ChatClient::@8ca63c80a879d0067daa",
-					"jsonFile" : "target-ChatClient-Debug-27ff82afb6b45377ffd0.json",
+					"jsonFile" : "target-ChatClient-Debug-263094a93af44d6523aa.json",
 					"name" : "ChatClient",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 2,
 					"id" : "ChatServer::@2804e40980a64c7d7ad1",
-					"jsonFile" : "target-ChatServer-Debug-2795a7b905878f9ed830.json",
+					"jsonFile" : "target-ChatServer-Debug-6731ea5a8459c72580d2.json",
 					"name" : "ChatServer",
 					"projectIndex" : 0
 				}
